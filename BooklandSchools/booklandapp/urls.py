@@ -1,7 +1,5 @@
-from django.contrib import admin
 from django.urls import path
-
-from booklandapp import views
+from . import views
 
 urlpatterns = [
     path('', views.index, name='index'),
@@ -12,5 +10,4 @@ urlpatterns = [
     path('events/', views.events, name='events'),
     path('faqs/', views.faqs, name='faqs'),
     path('fees/', views.fees, name='fees'),
-    path('admin/', admin.site.urls),
 ]
